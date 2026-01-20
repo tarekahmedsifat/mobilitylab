@@ -1,0 +1,5 @@
+{
+  "name": "Semiconductor Mobility Lab",
+  "description": "A professional scientific visualization tool for exploring electron and hole mobility in Si, Ge, and GaAs based on the Caughey-Thomas model at 300K.",
+  "requestFramePermissions": []
+}
